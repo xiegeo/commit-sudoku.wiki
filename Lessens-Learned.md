@@ -6,7 +6,7 @@ Doing something different and just for fun. I tell myself to be wrong is to lear
 
 One of many news things to try is shameless promotion. I'm terrible on promotion on the account of never doing it. Why can't my projects just speak for themselves?
 
-So far, I have shared this project on /r/programmerhumor and it's discord server in reddit. It got about a 300 visitor bump and a few pull request from that. The pulls come more steadily in the long run than the visitor count. I'm not sure why.
+So far, I have shared this project on /r/programmerhumor and it's discord server in reddit. It got about a 300 visitor bump and a few pull request from that. The pulls come more steadily in the long run than the visitor count. I'm not sure why. A later submission to r/coding was very successful and generated a number of [comments](https://www.reddit.com/r/coding/comments/8efc6s/accepting_pull_requests_to_collectively_finish_a/)
 
 I'm on the lookout for other places to spam this project. 
 
